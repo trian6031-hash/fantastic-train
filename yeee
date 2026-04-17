@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Website Runner Test</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; }
+        .status { padding: 10px; background: #e7f3ff; border: 1px solid #bde0fe; margin-bottom: 10px; }
+        iframe { width: 100%; height: 500px; border: 2px solid #ccc; }
+    </style>
+</head>
+<body>
+
+    <div class="status">
+        <strong>Status:</strong> If the box below is empty, the website is blocking the connection. If you see Wikipedia, your code works!
+    </div>
+
+    <!-- Wikipedia allows embedding, unlike Xbox or Google -->
+    <iframe src="https://en.m.wikipedia.org/wiki/Main_Page"></iframe>
+
+</body>
+</html>
